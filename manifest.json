@@ -6,14 +6,14 @@
   "server_baseline_sha256": "04e9d70bd9fc654e872be91ae3edb10d625998078a14a3a9525e9d4151effb2e",
   "files": {
     "README.md": {
-      "bytes": 1667,
-      "sha256": "029d56193bba53fd73fb7a0729105310d626aa8331a1b05b32c8d7bdd8aeca18",
-      "git_blob_sha1": "0603437956122563d09fb5fd79f07ec542713567"
+      "bytes": 1781,
+      "sha256": "6a32130cbfaae7fb9fbb8013282e205a134a1963444e963a71dcc83015ba1c76",
+      "git_blob_sha1": "1c56da4ccf397f8e9c1b807cb7b7cd64d1d9ba19"
     },
     "docs/recognition.md": {
-      "bytes": 4657,
-      "sha256": "256703a22979e2de5601583cbafd2348ac136ff198e394ce9d49a4ec37f30d9f",
-      "git_blob_sha1": "c27142e67eeb1a0a544f43a0abbfa6af1d75f4f9"
+      "bytes": 4761,
+      "sha256": "5a5447f36b8efe2ce4d8015076710e4bfc3aa2b58d61720ea6f481b3416eee44",
+      "git_blob_sha1": "c299e1f02b484815320d124fea00c4d8f17b90ef"
     },
     "docs/evidence.md": {
       "bytes": 4128,
@@ -107,6 +107,11 @@
       "sha256": "b379faa77a80bd4ce7df53adf4cc2650979d3991634e01777990ccfd63ea1014",
       "git_blob_sha1": "cd9460c462ac05291c4f1341eed346057a2aabaa",
       "cases": 16
+    },
+    "docs/input-separators.md": {
+      "bytes": 2708,
+      "sha256": "9e37fc9d58965438fc8e4632a574ebd277f0f2ed1f0937ab87c2942335cede6a",
+      "git_blob_sha1": "d516bb93238d3858cf1d7e06141e82ff22b2ecc8"
     }
   },
   "updated_on": "2026-12-10"

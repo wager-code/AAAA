@@ -4,6 +4,7 @@
 
 | 入口 | 内容 |
 | --- | --- |
+| [分隔符与金额后缀](docs/input-separators.md) | 双端实测支持范围、分笔和金额归属差异 |
 | [识别方法](docs/recognition.md) | 分段、选号、金额单位、小数、重复项、知识库与 AI 的处理顺序 |
 | [样例原文 TXT](examples/originals.txt) | 原样保留标点和换行，条目前标明可回查的 ID |
 | [本地知识条目](data/knowledge-local.json) | 原文、规范文本、备注和适用条件，可用 ID 对照验收用例 |
