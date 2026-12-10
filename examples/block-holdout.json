@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "holdout-price-after-closed",
+      "raw": "04 17各4\n各号8元",
+      "review": true,
+      "blocks": [
+        {"line_start":1,"line_end":1,"region":"Macau","status":"ready","reason_code":null,"items":[["新澳","特码","04","4","47",null],["新澳","特码","17","4","47",null]],"subtotal":"8"},
+        {"line_start":2,"line_end":2,"region":"Macau","status":"review","reason_code":"orphan_amount","items":[],"subtotal":null}
+      ]
+    },
+    {
+      "id": "holdout-price-after-gap",
+      "raw": "04 17\n\n各号8元",
+      "review": true,
+      "blocks": [
+        {"line_start":1,"line_end":1,"region":"Macau","status":"review","reason_code":"missing_amount_before_gap","items":[],"subtotal":null},
+        {"line_start":3,"line_end":3,"region":"Macau","status":"review","reason_code":"orphan_amount","items":[],"subtotal":null}
+      ]
+    },
+    {
+      "id": "holdout-region-heading-before-gap",
+      "raw": "香港\n\n04、17各8",
+      "items": [["香港","特码","04","8","47",null],["香港","特码","17","8","47",null]],
+      "blocks": [
+        {"line_start":1,"line_end":3,"region":"HK","status":"ready","reason_code":null,"items":[["香港","特码","04","8","47",null],["香港","特码","17","8","47",null]],"subtotal":"16"}
+      ]
+    },
+    {
+      "id": "holdout-repeated-region-boundary",
+      "raw": "香港\n18、35\n香港\n46各9",
+      "review": true,
+      "blocks": [
+        {"line_start":1,"line_end":2,"region":"HK","status":"review","reason_code":"missing_amount_before_region","items":[],"subtotal":null},
+        {"line_start":3,"line_end":4,"region":"HK","status":"ready","reason_code":null,"items":[["香港","特码","46","9","47",null]],"subtotal":"9"}
+      ]
+    },
+    {
+      "id": "holdout-standalone-price-valid",
+      "raw": "23 38 46\n各号7元",
+      "items": [["新澳","特码","23","7","47",null],["新澳","特码","38","7","47",null],["新澳","特码","46","7","47",null]],
+      "blocks": [
+        {"line_start":1,"line_end":2,"region":"Macau","status":"ready","reason_code":null,"items":[["新澳","特码","23","7","47",null],["新澳","特码","38","7","47",null],["新澳","特码","46","7","47",null]],"subtotal":"21"}
+      ]
+    },
+    {
+      "id": "holdout-closed-then-mixed-wrap",
+      "raw": "18各9\n22··24｜\n29各6",
+      "items": [["新澳","特码","18","9","47",null],["新澳","特码","22","6","47",null],["新澳","特码","24","6","47",null],["新澳","特码","29","6","47",null]],
+      "blocks": [
+        {"line_start":1,"line_end":1,"region":"Macau","status":"ready","reason_code":null,"items":[["新澳","特码","18","9","47",null]],"subtotal":"9"},
+        {"line_start":2,"line_end":3,"region":"Macau","status":"ready","reason_code":null,"items":[["新澳","特码","22","6","47",null],["新澳","特码","24","6","47",null],["新澳","特码","29","6","47",null]],"subtotal":"18"}
+      ]
+    },
+    {
+      "id": "holdout-old-macau-price",
+      "raw": "老澳\n31、43\n各号6元",
+      "items": [["老澳","特码","31","6","47",null],["老澳","特码","43","6","47",null]],
+      "blocks": [
+        {"line_start":1,"line_end":3,"region":"OldMacau","status":"ready","reason_code":null,"items":[["老澳","特码","31","6","47",null],["老澳","特码","43","6","47",null]],"subtotal":"12"}
+      ]
+    },
+    {
+      "id": "holdout-combination-standalone-price",
+      "raw": "二中二 12\n25\n每组7",
+      "items": [["新澳","二中二","12、25","7","60",null]],
+      "blocks": [
+        {"line_start":1,"line_end":3,"region":"Macau","status":"ready","reason_code":null,"items":[["新澳","二中二","12、25","7","60",null]],"subtotal":"7"}
+      ]
+    },
+    {
+      "id": "holdout-decimal-repeated-positive",
+      "raw": "38·38｜\n41各7.5元",
+      "decimal": true,
+      "ordered": true,
+      "items": [["新澳","特码","38","7.5","47",null],["新澳","特码","38","7.5","47",null],["新澳","特码","41","7.5","47",null]],
+      "blocks": [
+        {"line_start":1,"line_end":2,"region":"Macau","status":"ready","reason_code":null,"items":[["新澳","特码","38","7.5","47",null],["新澳","特码","38","7.5","47",null],["新澳","特码","41","7.5","47",null]],"subtotal":"22.5"}
+      ]
+    },
+    {
+      "id": "holdout-decimal-repeated-disabled",
+      "raw": "38·38｜\n41各7.5元",
+      "decimal": false,
+      "review": true,
+      "blocks": [
+        {"line_start":1,"line_end":2,"region":"Macau","status":"review","reason_code":"decimal_amount_disabled","items":[],"subtotal":null}
+      ]
+    },
+    {
+      "id": "holdout-broken-decimal",
+      "raw": "17各6.\n5",
+      "decimal": true,
+      "review": true,
+      "blocks": [
+        {"line_start":1,"line_end":2,"region":"Macau","status":"review","reason_code":"broken_decimal_amount","items":[],"subtotal":null}
+      ]
+    },
+    {
+      "id": "holdout-colon-ambiguity",
+      "raw": "28::37\n41各6",
+      "review": true,
+      "blocks": [
+        {"line_start":1,"line_end":2,"region":"Macau","status":"review","reason_code":"ambiguous_separator","items":[],"subtotal":null}
+      ]
+    }
+  ]
+}

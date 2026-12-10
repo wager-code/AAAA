@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "candidates": [
+    {"id":"multiline","original":"06 18\n27各9元","normalized":"06 18 27各9元","published":true,"amount_modes":["per_number"]},
+    {"id":"one-line","original":"09 24 38各9元","normalized":"09 24 38各9元","published":true,"amount_modes":["per_number"]},
+    {"id":"standalone-price","original":"08 19 34\n各号6元","normalized":"08 19 34各6元","published":true,"amount_modes":["per_number"]},
+    {"id":"trailing-price","original":"07 16\n38各6元","normalized":"07 16 38各6元","published":true,"amount_modes":["per_number"]},
+    {"id":"decorated","original":"08·19｜\n34各8元","normalized":"08 19 34各8元","published":true,"amount_modes":["per_number"]},
+    {"id":"ideographic-comma","original":"09、21\n33各8元","normalized":"09 21 33各8元","published":true,"amount_modes":["per_number"]},
+    {"id":"decimal","original":"12、24各7.5元","normalized":"12 24各7.5元","published":true,"amount_modes":["per_number"]},
+    {"id":"integer","original":"13、25各7元","normalized":"13 25各7元","published":true,"amount_modes":["per_number"]},
+    {"id":"plain-dot","original":"06.18.27各8元","normalized":"06 18 27各8元","published":true,"amount_modes":["per_number"]},
+    {"id":"pair","original":"二中二 08 19每组6元","normalized":"二中二 08 19各6元","published":true,"amount_modes":["per_group"]},
+    {"id":"triplet","original":"三中三 08 19 34每组6元","normalized":"三中三 08 19 34各6元","published":true,"amount_modes":["per_group"]},
+    {"id":"pair-and-number","original":"二中二 06 18每组7元\n16、41各5元","normalized":"二中二 06 18各7元\n16 41各5元","published":true,"amount_modes":["per_group","per_number"]},
+    {"id":"zodiac-per-number","original":"牛鼠各号100","normalized":"牛鼠各号100","published":true,"amount_modes":["per_number"]},
+    {"id":"zodiac-per-animal","original":"牛鼠各100元","normalized":"牛鼠各100元","published":true,"amount_modes":["per_zodiac_split"]},
+    {"id":"zodiac-bare-exact","original":"牛鼠各100","normalized":"牛鼠各100元","published":true,"amount_modes":["per_zodiac_split"],"exact_only":true},
+    {"id":"zodiac-total","original":"马龙狗牛鸡兔1000","normalized":"马龙狗牛鸡兔1000","published":true,"amount_modes":["total_split"],"exact_only":true},
+    {"id":"same-hk","original":"香港\n08、19\n34各8元","normalized":"香港\n08 19 34各8元","published":true,"amount_modes":["per_number"]},
+    {"id":"other-region","original":"新澳\n08、19\n34各8元","normalized":"新澳\n08 19 34各8元","published":true,"amount_modes":["per_number"]},
+    {"id":"draft","original":"06·18｜\n27各9元","normalized":"06 18 27各9元","published":false,"amount_modes":["per_number"]}
+  ],
+  "cases": [
+    {"id":"rank-multiline","query":"11 23\n42各7元","candidate_ids":["one-line","multiline"],"expected_features":{"is_multiline":true,"has_standalone_price_line":false,"has_decimal_amount":false},"prefer":[["multiline","one-line"]]},
+    {"id":"rank-standalone-price","query":"07 16 38\n各号8元","candidate_ids":["trailing-price","standalone-price"],"expected_features":{"is_multiline":true,"has_standalone_price_line":true,"has_decimal_amount":false},"prefer":[["standalone-price","trailing-price"]]},
+    {"id":"rank-decorated","query":"11·22｜\n39各7元","candidate_ids":["ideographic-comma","decorated"],"expected_features":{"is_multiline":true,"separator_pattern":["middle_dot","vertical_bar"],"has_decimal_amount":false},"prefer":[["decorated","ideographic-comma"]]},
+    {"id":"rank-decimal","query":"14、29各6.5元","candidate_ids":["integer","decimal"],"expected_features":{"is_multiline":false,"separator_pattern":["ideographic_comma"],"has_decimal_amount":true},"prefer":[["decimal","integer"]]},
+    {"id":"dots-are-selectors","query":"03.16.29各6元","candidate_ids":["decimal","plain-dot"],"expected_features":{"separator_pattern":["dot"],"has_decimal_amount":false},"prefer":[["plain-dot","decimal"]]},
+    {"id":"plain-dot-and-decimal","query":"03.16.29各6.5元","candidate_ids":["plain-dot","decimal"],"expected_features":{"separator_pattern":["dot"],"has_decimal_amount":true}},
+    {"id":"exclude-group-for-per-number","query":"08、19、34各6元","candidate_ids":["pair","triplet","one-line"],"include":["one-line"],"exclude":["pair","triplet"]},
+    {"id":"exclude-different-combinations","query":"二中二 12 35每组6元","candidate_ids":["triplet","one-line","pair"],"include":["pair"],"exclude":["triplet","one-line"]},
+    {"id":"exclude-per-animal-and-total","query":"牛鼠各号8元","candidate_ids":["zodiac-per-animal","zodiac-total","zodiac-bare-exact","zodiac-per-number"],"include":["zodiac-per-number"],"exclude":["zodiac-per-animal","zodiac-total","zodiac-bare-exact"]},
+    {"id":"exclude-per-number-for-per-animal","query":"牛鼠各8元","candidate_ids":["zodiac-per-number","zodiac-total","zodiac-per-animal"],"include":["zodiac-per-animal"],"exclude":["zodiac-per-number","zodiac-total"],"expected_total":"16"},
+    {"id":"exact-no-provider","query":"牛鼠各100","candidate_ids":["zodiac-bare-exact","zodiac-per-number"],"exact_match":"zodiac-bare-exact","expected_total":"200","provider_calls":0},
+    {"id":"confirmed-zodiac-101-review","query":"牛鼠各101","candidate_ids":["zodiac-bare-exact","zodiac-total","zodiac-per-animal","zodiac-per-number"],"exclude":["zodiac-bare-exact","zodiac-total","zodiac-per-animal","zodiac-per-number"],"expected_count":0,"provider_calls":0,"expected_amount_mode":"per_zodiac_split","expected_review":"zodiac_budget_split"},
+    {"id":"retain-region-preference","query":"香港\n07、18\n35各8元","candidate_ids":["other-region","same-hk"],"prefer":[["same-hk","other-region"]]},
+    {"id":"published-only-cap","query":"07·18｜\n28各7元","candidate_ids":["draft","multiline","one-line","decorated","ideographic-comma","standalone-price"],"include":["decorated"],"exclude":["draft"],"expected_count":3},
+    {"id":"cover-multiple-plays","query":"二中二 12 35每组6元\n23、45各7元","candidate_ids":["multiline","standalone-price","one-line","pair","triplet","pair-and-number"],"include":["pair-and-number","pair"],"exclude":["triplet"],"prefer":[["pair-and-number","pair"]],"expected_count":3,"expected_covered_plays":["i2","std"]},
+    {"id":"short-list-no-conflicting-backfill","query":"二中二 12 35每组6元","candidate_ids":["triplet","one-line"],"exclude":["triplet","one-line"],"expected_count":0}
+  ]
+}

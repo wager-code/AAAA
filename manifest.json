@@ -6,19 +6,19 @@
   "server_baseline_sha256": "04e9d70bd9fc654e872be91ae3edb10d625998078a14a3a9525e9d4151effb2e",
   "files": {
     "README.md": {
-      "bytes": 1475,
-      "sha256": "8ebbbfc359eb6c750cf870562add5673cb0ba0bad9b4fee2a0f04f57b9f3920a",
-      "git_blob_sha1": "6b191fac158c06adfce4813c8f0615d3c6bab30e"
+      "bytes": 1667,
+      "sha256": "029d56193bba53fd73fb7a0729105310d626aa8331a1b05b32c8d7bdd8aeca18",
+      "git_blob_sha1": "0603437956122563d09fb5fd79f07ec542713567"
     },
     "docs/recognition.md": {
-      "bytes": 3943,
-      "sha256": "f3717d8691bb19f1c5acd5410665022ea05fe9a85e9c0f93e303b68851f43927",
-      "git_blob_sha1": "f3e3baca59d8617470a33c06d7e3fcfc7cb1ac6a"
+      "bytes": 4657,
+      "sha256": "256703a22979e2de5601583cbafd2348ac136ff198e394ce9d49a4ec37f30d9f",
+      "git_blob_sha1": "c27142e67eeb1a0a544f43a0abbfa6af1d75f4f9"
     },
     "docs/evidence.md": {
-      "bytes": 3700,
-      "sha256": "7de9b0f92b419cd403db1e0fffb5f3f87e9317bd572c74704c0fed401713eff5",
-      "git_blob_sha1": "f5944005f9814eb8d28aba56ed99182a02b272ee"
+      "bytes": 4128,
+      "sha256": "f7b0210d7d5fd5e2437f65a8e231ca78e38c057ca0d870c26a53413493036677",
+      "git_blob_sha1": "6c1308323f910e39c8792eeef7229b66189208ea"
     },
     "docs/analysis.md": {
       "bytes": 2034,
@@ -86,15 +86,28 @@
       "cases": 6
     },
     "examples/zodiac-parity.json": {
-      "bytes": 9880,
-      "sha256": "bd553fbb0e982580da765e6c1d5ac75fbda8583e88a79a5c5319e6281f55a704",
-      "git_blob_sha1": "17d531038dd2ee2e6477491bd22549a37843a29f",
-      "cases": 7
+      "bytes": 25783,
+      "sha256": "bec5ee1f861d67b251d2bd566abd35796ef5e391cc2b0d35bbe41a9097138c4a",
+      "git_blob_sha1": "5fd150ea79a6fb1e26480ae7a64d3a3217712b04",
+      "cases": 11
     },
     "examples/originals.txt": {
       "bytes": 7246,
       "sha256": "d15cda743d10010090f370300630e51693c4393cda5fc9b4c6bad9da80d465d0",
       "git_blob_sha1": "f3316a16f447c8fd2a7cc8aeed255d0a51d7dcb9"
+    },
+    "examples/block-holdout.json": {
+      "bytes": 5160,
+      "sha256": "bd5760a11439a968a131086274f023ccf467855c3c50a30f6697109d88381bbc",
+      "git_blob_sha1": "7245ac1e12cacf4e29525fbcfb8acd4230d54577",
+      "cases": 12
+    },
+    "examples/recall-ranking.json": {
+      "bytes": 6513,
+      "sha256": "b379faa77a80bd4ce7df53adf4cc2650979d3991634e01777990ccfd63ea1014",
+      "git_blob_sha1": "cd9460c462ac05291c4f1341eed346057a2aabaa",
+      "cases": 16
     }
-  }
+  },
+  "updated_on": "2026-12-10"
 }
