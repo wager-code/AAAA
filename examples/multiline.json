@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "cases": [
+    {"id": "plain-wrap", "raw": "04 17\n26各8元", "qt_manual": false, "items": [["新澳", "特码", "04", "8", "47", null], ["新澳", "特码", "17", "8", "47", null], ["新澳", "特码", "26", "8", "47", null]]},
+    {"id": "decorated-wrap", "raw": "04、、..17｜\n26各8元", "qt_manual": true, "items": [["新澳", "特码", "04", "8", "47", null], ["新澳", "特码", "17", "8", "47", null], ["新澳", "特码", "26", "8", "47", null]]},
+    {"id": "separate-price", "raw": "04 17\n26\n各8元", "qt_manual": true, "items": [["新澳", "特码", "04", "8", "47", null], ["新澳", "特码", "17", "8", "47", null], ["新澳", "特码", "26", "8", "47", null]]},
+    {"id": "keep-legacy-separate-price", "raw": "04 17\n26\n各号8元", "qt_manual": false, "items": [["新澳", "特码", "04", "8", "47", null], ["新澳", "特码", "17", "8", "47", null], ["新澳", "特码", "26", "8", "47", null]]},
+    {"id": "separate-price-one-number-line", "raw": "04 17 26\n各号8元", "qt_manual": true, "items": [["新澳", "特码", "04", "8", "47", null], ["新澳", "特码", "17", "8", "47", null], ["新澳", "特码", "26", "8", "47", null]]},
+    {"id": "decorated-wrap-repeated-hk", "raw": "香港\r\n０４··０４｜\r\n１７每号８．５元", "decimal": true, "qt_manual": true, "ordered": true, "items": [["香港", "特码", "04", "8.5", "47", null], ["香港", "特码", "04", "8.5", "47", null], ["香港", "特码", "17", "8.5", "47", null]]},
+    {"id": "decorated-wrap-keep-closed-order", "raw": "04各4\n09·10｜\n17各8", "qt_manual": true, "items": [["新澳", "特码", "04", "4", "47", null], ["新澳", "特码", "09", "8", "47", null], ["新澳", "特码", "10", "8", "47", null], ["新澳", "特码", "17", "8", "47", null]]},
+    {"id": "two-in-two-wrap", "raw": "二中二 04\n17每组8", "qt_manual": true, "items": [["新澳", "二中二", "04、17", "8", "60", null]]},
+    {"id": "three-in-three-wrap", "raw": "老澳\n三中三 04··17\n26\n每组8米", "qt_manual": true, "items": [["老澳", "三中三", "04、17、26", "8", "600", null]]},
+    {"id": "four-in-four-wrap", "raw": "四中四 04、17\n26、31各组8", "qt_manual": true, "items": [["新澳", "四中四", "04、17、26、31", "8", "9800", null]]},
+    {"id": "wrap-digit-split", "raw": "1\n7各8元", "review": true},
+    {"id": "wrap-invalid-number", "raw": "04·50｜\n17各8", "review": true},
+    {"id": "wrap-colon-between-numbers", "raw": "04::17\n26各8", "review": true},
+    {"id": "wrap-after-gap", "raw": "04、17、26\n\n31各8", "review": true},
+    {"id": "wrap-between-regions", "raw": "香港\n04、17、26\n新澳\n32各8\n香港\n09·10｜\n31各8", "review": true},
+    {"id": "wrap-between-plays", "raw": "04、17、26\n二中二 31\n42每组8", "review": true},
+    {"id": "wrap-duplicate-combination", "raw": "二中二 04\n04每组8", "review": true},
+    {"id": "wrap-wrong-combination-size", "raw": "二中二 04 17\n26每组8", "review": true},
+    {"id": "wrap-price-missing", "raw": "04、17\n26", "review": true},
+    {"id": "wrap-broken-decimal", "raw": "04 17各8.\n5", "decimal": true, "review": true},
+    {"id": "wrap-precision-policy", "raw": "04·17｜\n26各8.5", "review": true}
+  ]
+}

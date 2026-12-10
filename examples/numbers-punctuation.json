@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "说明": "Qt 的合成样例。清楚的号码列表逐项核对，金额边界有歧义时留待复核。",
+  "cases": [
+    {"id": "number-middle-dot-pipe", "raw": "01··02｜03各10", "ordered": true, "items": [["新澳", "特码", "01", "10", "47", null], ["新澳", "特码", "02", "10", "47", null], ["新澳", "特码", "03", "10", "47", null]]},
+    {"id": "number-Chinese-stop", "raw": "06。。18、、30各8", "ordered": true, "items": [["新澳", "特码", "06", "8", "47", null], ["新澳", "特码", "18", "8", "47", null], ["新澳", "特码", "30", "8", "47", null]]},
+    {"id": "number-bullet-and-repeated-colon", "raw": "特：04••16、各：：10.5元", "decimal": true, "ordered": true, "items": [["新澳", "特码", "04", "10.5", "47", null], ["新澳", "特码", "16", "10.5", "47", null]]},
+    {"id": "number-explicit-odds", "raw": "46倍\n香港\n02、、·14／／26各==8元", "ordered": true, "items": [["香港", "特码", "02", "8", "46", "46"], ["香港", "特码", "14", "8", "46", "46"], ["香港", "特码", "26", "8", "46", "46"]]},
+    {"id": "number-decorated-repeats-preserved", "raw": "07·07,,19各9", "ordered": true, "items": [["新澳", "特码", "07", "9", "47", null], ["新澳", "特码", "07", "9", "47", null], ["新澳", "特码", "19", "9", "47", null]]},
+    {"id": "existing-number-punctuation", "raw": "08,,20..32各10.5", "decimal": true, "ordered": true, "items": [["新澳", "特码", "08", "10.5", "47", null], ["新澳", "特码", "20", "10.5", "47", null], ["新澳", "特码", "32", "10.5", "47", null]]},
+    {"id": "number-no-marker", "raw": "01··02｜03 10", "review": true},
+    {"id": "number-bad-decimal", "raw": "01··02各10..5元", "decimal": true, "review": true},
+    {"id": "number-fake-decimal", "raw": "01··02各..5元", "decimal": true, "review": true},
+    {"id": "number-ambiguous-colon", "raw": "01::02各10", "review": true},
+    {"id": "number-outside-range", "raw": "01··50各10", "review": true},
+    {"id": "number-new-list-integer-precision", "raw": "01··02各10.5元", "review": true},
+    {"id": "number-paragraph-boundary", "raw": "01··02\n\n03各10", "review": true}
+  ]
+}
