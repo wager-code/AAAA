@@ -6,19 +6,19 @@
   "server_baseline_sha256": "04e9d70bd9fc654e872be91ae3edb10d625998078a14a3a9525e9d4151effb2e",
   "files": {
     "README.md": {
-      "bytes": 1781,
-      "sha256": "6a32130cbfaae7fb9fbb8013282e205a134a1963444e963a71dcc83015ba1c76",
-      "git_blob_sha1": "1c56da4ccf397f8e9c1b807cb7b7cd64d1d9ba19"
+      "bytes": 2112,
+      "sha256": "b940245b672f390bbd78d517c20381113874c1465f0fcf8e12bd7f52430c5653",
+      "git_blob_sha1": "87f9b28923507f509c372d9b4090ecb927540282"
     },
     "docs/recognition.md": {
-      "bytes": 4761,
-      "sha256": "5a5447f36b8efe2ce4d8015076710e4bfc3aa2b58d61720ea6f481b3416eee44",
-      "git_blob_sha1": "c299e1f02b484815320d124fea00c4d8f17b90ef"
+      "bytes": 5268,
+      "sha256": "37fd94d4523cf492ef4d3b2a531ff42f8ff656fb7135272943d6af4242f6b6a5",
+      "git_blob_sha1": "82d3e79dfca2ce9fac170dc2caf389d7f2dff233"
     },
     "docs/evidence.md": {
-      "bytes": 4128,
-      "sha256": "f7b0210d7d5fd5e2437f65a8e231ca78e38c057ca0d870c26a53413493036677",
-      "git_blob_sha1": "6c1308323f910e39c8792eeef7229b66189208ea"
+      "bytes": 5177,
+      "sha256": "6aae862812ebf64e59ee7fab3ef360e69280031be3d67dd5128c456be5a19388",
+      "git_blob_sha1": "250d91b336566e44eab27e5e8ae7fe002654b102"
     },
     "docs/analysis.md": {
       "bytes": 2034,
@@ -109,10 +109,26 @@
       "cases": 16
     },
     "docs/input-separators.md": {
-      "bytes": 2708,
-      "sha256": "9e37fc9d58965438fc8e4632a574ebd277f0f2ed1f0937ab87c2942335cede6a",
-      "git_blob_sha1": "d516bb93238d3858cf1d7e06141e82ff22b2ecc8"
+      "bytes": 3064,
+      "sha256": "9bfaeec2cb9e5b2b67ba62ceb34d37d830fee1ea3bbcf82979d08edccf688d52",
+      "git_blob_sha1": "ae2a2518fe838a32dfa3b60f6d344a4951390948"
+    },
+    "docs/robot-recognition.md": {
+      "bytes": 4271,
+      "sha256": "2c7f1036554241394db507ec7dcc7343576e5a7e53139358d621e2829e4da0c9",
+      "git_blob_sha1": "a87a05b00cd3fd9742bec9c8b4db19a06d81f190"
+    },
+    "examples/maintenance-regression.json": {
+      "bytes": 30098,
+      "sha256": "1fd26b36967e0acd1dd4eae88651a6a0a0da00fff2b25af7ff41aa5aca0de226",
+      "git_blob_sha1": "a487b4a4bf2274e73fdf6456db7b74f70e85238f",
+      "cases": 80,
+      "review_cases": 39
     }
   },
-  "updated_on": "2026-12-10"
+  "updated_on": "2026-12-11",
+  "robot_entry": {
+    "guide": "docs/robot-recognition.md",
+    "examples": "examples/maintenance-regression.json"
+  }
 }

@@ -1,0 +1,1552 @@
+{
+  "schema": 1,
+  "scope": "synthetic_and_confirmed_rule_examples",
+  "verified_on": "2026-12-11",
+  "client": "Qt 0.6.21 maintenance build",
+  "server": "0.5.87 signed candidate baseline plus isolated maintenance patch",
+  "deployed_to_production": false,
+  "default_region": "新澳",
+  "amount_unit": "元",
+  "item_fields": [
+    "region",
+    "play",
+    "target",
+    "amount",
+    "odds_override"
+  ],
+  "verification": {
+    "full_regression": 1218,
+    "preserved_preceding_cases": 1194,
+    "newly_blocked_ambiguous_cases": 10,
+    "added_checks": 14
+  },
+  "cases": [
+    {
+      "id": "P01",
+      "category": "括号分组及金额精度",
+      "raw": "三有（牛虎猴）（猪羊龙）各4.5元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "三连肖",
+          "牛、虎、猴",
+          "4.5",
+          null
+        ],
+        [
+          "新澳",
+          "三连肖",
+          "猪、羊、龙",
+          "4.5",
+          null
+        ]
+      ],
+      "total": "9.0"
+    },
+    {
+      "id": "P02",
+      "category": "括号分组及金额精度",
+      "raw": "三连肖 牛虎猴各4.5元\n三连肖 猪羊龙各4.5元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "三连肖",
+          "牛、虎、猴",
+          "4.5",
+          null
+        ],
+        [
+          "新澳",
+          "三连肖",
+          "猪、羊、龙",
+          "4.5",
+          null
+        ]
+      ],
+      "total": "9.0"
+    },
+    {
+      "id": "P03",
+      "category": "括号分组及金额精度",
+      "raw": "二有（鼠鸡）（龙兔）（羊猴）各6.7元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二连肖",
+          "鼠、鸡",
+          "6.7",
+          null
+        ],
+        [
+          "新澳",
+          "二连肖",
+          "龙、兔",
+          "6.7",
+          null
+        ],
+        [
+          "新澳",
+          "二连肖",
+          "羊、猴",
+          "6.7",
+          null
+        ]
+      ],
+      "total": "20.1"
+    },
+    {
+      "id": "P04",
+      "category": "括号分组及金额精度",
+      "raw": "三有（牛虎猴）（猪羊龙）各4.5元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "B02",
+      "category": "括号分组及金额精度",
+      "raw": "三有（牛虎猴）（猪羊龙）各4.55元",
+      "decimal": true,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "B06",
+      "category": "括号分组及金额精度",
+      "raw": "三有（牛虎猴）（猪羊龙）各0.5元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "C01",
+      "category": "括号分组及金额精度",
+      "raw": "老澳：二有(牛虎)(猴猪)各4.5元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "老澳",
+          "二连肖",
+          "牛、虎",
+          "4.5",
+          null
+        ],
+        [
+          "老澳",
+          "二连肖",
+          "猴、猪",
+          "4.5",
+          null
+        ]
+      ],
+      "total": "9.0"
+    },
+    {
+      "id": "C03",
+      "category": "括号分组及金额精度",
+      "raw": "二有(牛虎)(猴猪各4.5元",
+      "decimal": true,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "C06",
+      "category": "括号分组及金额精度",
+      "raw": "二有(牛虎)（猴猪）各4.5元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二连肖",
+          "牛、虎",
+          "4.5",
+          null
+        ],
+        [
+          "新澳",
+          "二连肖",
+          "猴、猪",
+          "4.5",
+          null
+        ]
+      ],
+      "total": "9.0"
+    },
+    {
+      "id": "T0511",
+      "category": "括号分组及金额精度",
+      "raw": "香港：二有(牛猴)(虎鼠)各43元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "二连肖",
+          "牛、猴",
+          "43",
+          null
+        ],
+        [
+          "香港",
+          "二连肖",
+          "虎、鼠",
+          "43",
+          null
+        ]
+      ],
+      "total": "86"
+    },
+    {
+      "id": "F043",
+      "category": "括号分组及金额精度",
+      "raw": "香港\n二有(猪虎)(狗兔)各13米",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "二连肖",
+          "猪、虎",
+          "13",
+          null
+        ],
+        [
+          "香港",
+          "二连肖",
+          "狗、兔",
+          "13",
+          null
+        ]
+      ],
+      "total": "26"
+    },
+    {
+      "id": "C07",
+      "category": "多组生肖缺玩法",
+      "raw": "鼠牛 虎兔 各8元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "C08",
+      "category": "多组生肖缺玩法",
+      "raw": "二连肖 鼠牛 各8元\n二连肖 虎兔 各8元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二连肖",
+          "鼠、牛",
+          "8",
+          null
+        ],
+        [
+          "新澳",
+          "二连肖",
+          "虎、兔",
+          "8",
+          null
+        ]
+      ],
+      "total": "16"
+    },
+    {
+      "id": "T0541",
+      "category": "多组生肖缺玩法",
+      "raw": "虎鼠牛  猴马龙  兔羊蛇 各49元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "T0381",
+      "category": "连码及平码分笔",
+      "raw": "二中二 36 20各33元，48 19各34元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "T0381-明确",
+      "category": "连码及平码分笔",
+      "raw": "二中二 36 20各33元，二中二 48 19各34元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "36、20",
+          "33",
+          null
+        ],
+        [
+          "新澳",
+          "二中二",
+          "48、19",
+          "34",
+          null
+        ]
+      ],
+      "total": "67"
+    },
+    {
+      "id": "T0383",
+      "category": "连码及平码分笔",
+      "raw": "三中二 44 46 13各46元，14 24 02各47元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "T0383-明确",
+      "category": "连码及平码分笔",
+      "raw": "三中二 44 46 13各46元，三中二 14 24 02各47元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "三中二",
+          "44、46、13",
+          "46",
+          null
+        ],
+        [
+          "新澳",
+          "三中二",
+          "14、24、02",
+          "47",
+          null
+        ]
+      ],
+      "total": "93"
+    },
+    {
+      "id": "T0821",
+      "category": "连码及平码分笔",
+      "raw": "平码 47各70元，16各28元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "T0821-明确",
+      "category": "连码及平码分笔",
+      "raw": "平码 47各70元，平码 16各28元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "平码",
+          "47",
+          "70",
+          null
+        ],
+        [
+          "新澳",
+          "平码",
+          "16",
+          "28",
+          null
+        ]
+      ],
+      "total": "98"
+    },
+    {
+      "id": "F095",
+      "category": "连码及平码分笔",
+      "raw": "二中二 10 27各12元，04 39各17元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "F095-明确",
+      "category": "连码及平码分笔",
+      "raw": "二中二 10 27各12元，二中二 04 39各17元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "10、27",
+          "12",
+          null
+        ],
+        [
+          "新澳",
+          "二中二",
+          "04、39",
+          "17",
+          null
+        ]
+      ],
+      "total": "29"
+    },
+    {
+      "id": "K01",
+      "category": "连码及平码分笔",
+      "raw": "二中二 36 20各33元,特码 48 19各34元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "36、20",
+          "33",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "48",
+          "34",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "19",
+          "34",
+          null
+        ]
+      ],
+      "total": "101"
+    },
+    {
+      "id": "K02",
+      "category": "连码及平码分笔",
+      "raw": "平码 47各70元；16各28元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "平码",
+          "47",
+          "70",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "16",
+          "28",
+          null
+        ]
+      ],
+      "total": "98"
+    },
+    {
+      "id": "K06",
+      "category": "连码及平码分笔",
+      "raw": "二中二 36、20各3.5元，二中二 48 19各4.7元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "36、20",
+          "3.5",
+          null
+        ],
+        [
+          "新澳",
+          "二中二",
+          "48、19",
+          "4.7",
+          null
+        ]
+      ],
+      "total": "8.2"
+    },
+    {
+      "id": "K08",
+      "category": "连码及平码分笔",
+      "raw": "二中二 36,20每组33元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "36、20",
+          "33",
+          null
+        ]
+      ],
+      "total": "33"
+    },
+    {
+      "id": "P12",
+      "category": "跨行组合和边界",
+      "raw": "香港\n特碰 08 19拖\n25 46每组6元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "特碰",
+          "08、25",
+          "6",
+          null
+        ],
+        [
+          "香港",
+          "特碰",
+          "08、46",
+          "6",
+          null
+        ],
+        [
+          "香港",
+          "特碰",
+          "19、25",
+          "6",
+          null
+        ],
+        [
+          "香港",
+          "特碰",
+          "19、46",
+          "6",
+          null
+        ]
+      ],
+      "total": "24"
+    },
+    {
+      "id": "P14",
+      "category": "跨行组合和边界",
+      "raw": "软碰 04 11\n拖23 42每组5元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "软碰",
+          "04、23",
+          "5",
+          null
+        ],
+        [
+          "新澳",
+          "软碰",
+          "04、42",
+          "5",
+          null
+        ],
+        [
+          "新澳",
+          "软碰",
+          "11、23",
+          "5",
+          null
+        ],
+        [
+          "新澳",
+          "软碰",
+          "11、42",
+          "5",
+          null
+        ]
+      ],
+      "total": "20"
+    },
+    {
+      "id": "P17",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0\n7各11元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "2连尾",
+          "0、7",
+          "11",
+          null
+        ]
+      ],
+      "total": "11"
+    },
+    {
+      "id": "P19",
+      "category": "跨行组合和边界",
+      "raw": "老澳\n三连尾 1 4\n8每组12元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "老澳",
+          "3连尾",
+          "1、4、8",
+          "12",
+          null
+        ]
+      ],
+      "total": "12"
+    },
+    {
+      "id": "P22",
+      "category": "跨行组合和边界",
+      "raw": "8不中 02 08 13 19\n24 31 42 46每组7元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "8不中",
+          "02、08、13、19、24、31、42、46",
+          "7",
+          null
+        ]
+      ],
+      "total": "7"
+    },
+    {
+      "id": "P24",
+      "category": "跨行组合和边界",
+      "raw": "香港\n三不中 06 27\n45每注9元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "3不中",
+          "06、27、45",
+          "9",
+          null
+        ]
+      ],
+      "total": "9"
+    },
+    {
+      "id": "F037",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二中二 08 24拖\n37 43每组9.3元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "二中二",
+          "08、37",
+          "9.3",
+          null
+        ],
+        [
+          "香港",
+          "二中二",
+          "08、43",
+          "9.3",
+          null
+        ],
+        [
+          "香港",
+          "二中二",
+          "24、37",
+          "9.3",
+          null
+        ],
+        [
+          "香港",
+          "二中二",
+          "24、43",
+          "9.3",
+          null
+        ]
+      ],
+      "total": "37.2"
+    },
+    {
+      "id": "F078",
+      "category": "跨行组合和边界",
+      "raw": "老澳\n四连尾 0.5.8\n9每组17元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "老澳",
+          "4连尾",
+          "0、5、8、9",
+          "17",
+          null
+        ]
+      ],
+      "total": "17"
+    },
+    {
+      "id": "T0481",
+      "category": "跨行组合和边界",
+      "raw": "二中二 10拖\n36 20每组39元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "10、36",
+          "39",
+          null
+        ],
+        [
+          "新澳",
+          "二中二",
+          "10、20",
+          "39",
+          null
+        ]
+      ],
+      "total": "78"
+    },
+    {
+      "id": "T0631",
+      "category": "跨行组合和边界",
+      "raw": "香港\n3不中 27 48\n19每组23元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "3不中",
+          "27、48、19",
+          "23",
+          null
+        ]
+      ],
+      "total": "23"
+    },
+    {
+      "id": "T0691",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二连尾 4\n5各51元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "2连尾",
+          "4、5",
+          "51",
+          null
+        ]
+      ],
+      "total": "51"
+    },
+    {
+      "id": "X01",
+      "category": "跨行组合和边界",
+      "raw": "香港\n四连尾 0\n2 5\n8\n每组2.5元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "4连尾",
+          "0、2、5、8",
+          "2.5",
+          null
+        ]
+      ],
+      "total": "2.5"
+    },
+    {
+      "id": "X02",
+      "category": "跨行组合和边界",
+      "raw": "老澳\n三不中 01\n24\n49各组６．５元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "老澳",
+          "3不中",
+          "01、24、49",
+          "6.5",
+          null
+        ]
+      ],
+      "total": "6.5"
+    },
+    {
+      "id": "X03",
+      "category": "跨行组合和边界",
+      "raw": "二中二 08\n拖\n25 46\n每组6.5元",
+      "decimal": true,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "08、25",
+          "6.5",
+          null
+        ],
+        [
+          "新澳",
+          "二中二",
+          "08、46",
+          "6.5",
+          null
+        ]
+      ],
+      "total": "13.0"
+    },
+    {
+      "id": "X04",
+      "category": "跨行组合和边界",
+      "raw": "香港\n特碰 08 19拖25\n46\n各组6元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "特碰",
+          "08、25",
+          "6",
+          null
+        ],
+        [
+          "香港",
+          "特碰",
+          "08、46",
+          "6",
+          null
+        ],
+        [
+          "香港",
+          "特碰",
+          "19、25",
+          "6",
+          null
+        ],
+        [
+          "香港",
+          "特碰",
+          "19、46",
+          "6",
+          null
+        ]
+      ],
+      "total": "24"
+    },
+    {
+      "id": "X05",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0\n\n7各11元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X06",
+      "category": "跨行组合和边界",
+      "raw": "三不中 02 08\n \n19每组7元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X07",
+      "category": "跨行组合和边界",
+      "raw": "二中二 08拖\n\n25每组6元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X08",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二连尾 0\n老澳\n7各11元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X09",
+      "category": "跨行组合和边界",
+      "raw": "香港\n三不中 02 08\n老澳\n19每组7元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X10",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二中二 08拖\n老澳\n25每组6元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X11",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二连尾 0\n香港\n7各11元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X12",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二中二 08拖\n老澳：25每组6元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X13",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0 7各11元\n二连尾 1\n8各20元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "2连尾",
+          "0、7",
+          "11",
+          null
+        ],
+        [
+          "新澳",
+          "2连尾",
+          "1、8",
+          "20",
+          null
+        ]
+      ],
+      "total": "31"
+    },
+    {
+      "id": "X14",
+      "category": "跨行组合和边界",
+      "raw": "三不中 02 08 19每组7元\n三不中 24 31\n42每组12元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "3不中",
+          "02、08、19",
+          "7",
+          null
+        ],
+        [
+          "新澳",
+          "3不中",
+          "24、31、42",
+          "12",
+          null
+        ]
+      ],
+      "total": "19"
+    },
+    {
+      "id": "X15",
+      "category": "跨行组合和边界",
+      "raw": "二中二 08拖25每组6元\n二中二 19拖\n46每组12元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "二中二",
+          "08、25",
+          "6",
+          null
+        ],
+        [
+          "新澳",
+          "二中二",
+          "19、46",
+          "12",
+          null
+        ]
+      ],
+      "total": "18"
+    },
+    {
+      "id": "X16",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0 7各11元\n18各5元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "2连尾",
+          "0、7",
+          "11",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "18",
+          "5",
+          null
+        ]
+      ],
+      "total": "16"
+    },
+    {
+      "id": "X17",
+      "category": "跨行组合和边界",
+      "raw": "三不中 02 08 19每组7元\n每组12元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X18",
+      "category": "跨行组合和边界",
+      "raw": "二中二 08拖25每组6元\n拖46每组12元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X19",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0 7各11元\n各11元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X20",
+      "category": "跨行组合和边界",
+      "raw": "二中二 08 19拖\n19 46每组6元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X21",
+      "category": "跨行组合和边界",
+      "raw": "四不中 02 3\n4 08各7元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X22",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0\n7各2.5元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X23",
+      "category": "跨行组合和边界",
+      "raw": "三不中 02 08\n19每组2.5元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X24",
+      "category": "跨行组合和边界",
+      "raw": "二中二 08拖\n25每组2.5元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X25",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0\n三不中 02 08\n19每组7元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X26",
+      "category": "跨行组合和边界",
+      "raw": "二连尾 0\n7各号11元",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "X27",
+      "category": "跨行组合和边界",
+      "raw": "香港\n二连尾 0\n7各11元\n老澳\n二中二 08拖\n25每组6元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "香港",
+          "2连尾",
+          "0、7",
+          "11",
+          null
+        ],
+        [
+          "老澳",
+          "二中二",
+          "08、25",
+          "6",
+          null
+        ]
+      ],
+      "total": "17"
+    },
+    {
+      "id": "J01",
+      "category": "两肖金额归属",
+      "raw": "马虎各120",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J02",
+      "category": "两肖金额归属",
+      "raw": "香港：马虎各１２０",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J03",
+      "category": "两肖金额归属",
+      "raw": "31各8;马虎各120",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J04",
+      "category": "两肖金额归属",
+      "raw": "马虎各12.5",
+      "decimal": true,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J05",
+      "category": "两肖金额归属",
+      "raw": "马虎各一百二十",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J06",
+      "category": "两肖金额归属",
+      "raw": "马虎各号120",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "特码",
+          "01",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "13",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "25",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "37",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "49",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "05",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "17",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "29",
+          "120",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "41",
+          "120",
+          null
+        ]
+      ],
+      "total": "1080"
+    },
+    {
+      "id": "J07",
+      "category": "两肖金额归属",
+      "raw": "马虎各120元",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "特码",
+          "01",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "13",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "25",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "37",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "49",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "05",
+          "30",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "17",
+          "30",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "29",
+          "30",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "41",
+          "30",
+          null
+        ]
+      ],
+      "total": "240"
+    },
+    {
+      "id": "J08",
+      "category": "两肖金额归属",
+      "raw": "包马120\n包虎120",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "特码",
+          "01",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "13",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "25",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "37",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "49",
+          "24",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "05",
+          "30",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "17",
+          "30",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "29",
+          "30",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "41",
+          "30",
+          null
+        ]
+      ],
+      "total": "240"
+    },
+    {
+      "id": "J09",
+      "category": "两肖金额归属",
+      "raw": "牛鼠各100",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "特码",
+          "06",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "18",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "30",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "42",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "07",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "19",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "31",
+          "25",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "43",
+          "25",
+          null
+        ]
+      ],
+      "total": "200"
+    },
+    {
+      "id": "J10",
+      "category": "两肖金额归属",
+      "raw": "牛鼠各101",
+      "decimal": true,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J11",
+      "category": "两肖金额归属",
+      "raw": "牛鼠各数101",
+      "decimal": false,
+      "review": false,
+      "items": [
+        [
+          "新澳",
+          "特码",
+          "06",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "18",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "30",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "42",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "07",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "19",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "31",
+          "101",
+          null
+        ],
+        [
+          "新澳",
+          "特码",
+          "43",
+          "101",
+          null
+        ]
+      ],
+      "total": "808"
+    },
+    {
+      "id": "J12",
+      "category": "两肖金额归属",
+      "raw": "鼠牛各100",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J13",
+      "category": "两肖金额归属",
+      "raw": "香港\n31各8\n马虎各120",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "J14",
+      "category": "两肖金额归属",
+      "raw": "马 虎各120",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "T0292",
+      "category": "两肖金额归属",
+      "raw": "牛狗各140",
+      "decimal": false,
+      "review": true,
+      "items": []
+    },
+    {
+      "id": "T0300",
+      "category": "两肖金额归属",
+      "raw": "鼠蛇各300",
+      "decimal": false,
+      "review": true,
+      "items": []
+    }
+  ]
+}
